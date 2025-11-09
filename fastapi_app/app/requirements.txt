@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+scikit-learn
+boto3
+pydantic
+python-multipart
+joblib
+pandas
+datetime
